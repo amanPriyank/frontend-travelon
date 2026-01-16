@@ -1,7 +1,7 @@
 import axios from 'axios'
 
 // Get API URL from env or use production URL
-const API_BASE_URL = import.meta.env.VITE_API_URL || 'https://travelon-backend.onrender.com'
+const API_BASE_URL = import.meta.env.VITE_API_URL || 'https://backend-travelon.onrender.com'
 
 // Create axios instance with cookies enabled
 const apiClient = axios.create({
